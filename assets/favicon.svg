@@ -1,16 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#17251d"/>
-      <stop offset="1" stop-color="#07100c"/>
-    </linearGradient>
-    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#d9ffe1"/>
-      <stop offset="1" stop-color="#7bea9b"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
-  <rect x=".75" y=".75" width="62.5" height="62.5" rx="17.25" fill="none" stroke="#d9ffe1" stroke-opacity=".16" stroke-width="1.5"/>
-  <path d="M47 15c-16 0-27 9.5-27 22 0 5 2.5 9.5 6.5 12 11-2.5 20.5-15 20.5-34Z" fill="url(#leaf)"/>
-  <path d="M22 47c5-11 12-18 21-23" fill="none" stroke="#07100c" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="320" height="320">
+  
+  <path d="M 26 93 C -1 75, -3 44, 26.5 5.5 Q 31 0.5, 35.5 5.5 C 60 28, 66 62, 26 93 Z" fill="#A6E96B" />
+  
+  <path d="M 26 93 C 14 62, 38 30, 88 27.5 Q 94 27, 93.5 34 C 94 78, 62 98, 26 93 Z" fill="#28B949" />
 </svg>
